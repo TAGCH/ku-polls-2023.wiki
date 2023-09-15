@@ -36,6 +36,13 @@ At the start of each iteration, the project pland and project requirements are r
 |:--------------------------------------:|--------------------|
 |   1         | Application displays a list of active polls and allows voting on each poll.           |
 |            | Application shows total "votes" for each choice in a poll. The results are persistent across restarts.         |
+|   2         | Application displays a ending date for voting.           |
+|            | Application allow the visitor view the results without voting.         |
+|            | Application allow the visitor to go back to list of polls.           |
+|   3        | Application can login, logout and signup.         |
+|            | Application allow the user vote only 1 vote per poll.          |
+|            | Application allow the user see the previously vote.         |
+|            | Make the better UI graphic.         |
 
 ## Technology and Tools
 * Python programming language to implement the application.
