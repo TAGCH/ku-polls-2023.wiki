@@ -14,4 +14,4 @@ Add the end date feature, improve navigation, and improve the security.
 3. The application allow the visitor to go back to list of polls.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/TAGCH/projects/3/views/1?layout=board).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/TAGCH/projects/2/views/4).
